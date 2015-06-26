@@ -2,7 +2,7 @@ Welcome to the npm-machete wiki!
 
 _____
 
-An overview of existing, similar projects can be [found here](). If we had a small summary of the best parts of each or where they could be improved we might better define the scope or features for `npm-machete`.
+An overview of existing, similar projects and possible resources can be [found here](https://github.com/NodejsHouston/npm-machete/wiki/Possible-Resources). If we had a small summary of the best parts of each or where they could be improved we might better define the scope or features for `npm-machete`.
 
 _____
 
