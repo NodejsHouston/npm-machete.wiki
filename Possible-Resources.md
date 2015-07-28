@@ -9,7 +9,7 @@ Below is a list of possible resources, similar in scope or possible integration 
    - Searching seems poor and strictly text based (exact match first)
 
  - Alternative to npm search http://node-modules.com/
-    - Allows for some level of "intelligent personalization" based on a Github login, which in effect is the following skew (the body of which can be [seen here](https://github.com/mafintosh/node-modules/tree/f595501c4bb73e6661ad683916e6f5eb6996d285/search-index):
+    - Allows for some level of "intelligent personalization" based on a Github login (implementation can be [seen here](https://github.com/mafintosh/node-modules/tree/f595501c4bb73e6661ad683916e6f5eb6996d285/search-index)), which in effect is the following skew:
 ```javascript
 	var SCORE_FOLLOWING_MAINTAINER = 500;
 	var SCORE_FOLLOWING_DEPENDENT = 250;
@@ -20,6 +20,7 @@ Below is a list of possible resources, similar in scope or possible integration 
 ```
 
  - Alternative to npm search https://nodejsmodules.org/
+   - opinionated "search" is more like a trend-list. Difficult to navigate and no obvious personalization available. Has some notion of "new" or "interesting" the workings of which are...[unclear](https://github.com/corruptmem/nodejsmodules/blob/bfd687f46659f2f61ce31b81389a2e59e63aa695/08-ScorePass4.coffee#L89-L136)
 
  - Complimentary service https://libraries.io/
    - A service that aggregates across multiple languages. To me, it looks to be of limited use because of the wide variety of projects that are returned (example: search "hapi" and get results for Python/Ruby).
